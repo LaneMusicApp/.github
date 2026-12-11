@@ -9,7 +9,6 @@
 
 <p align="center">
   <a href="https://github.com/LaneMusicApp/lanes-app/releases/latest"><img alt="Download Lane" src="https://img.shields.io/badge/DOWNLOAD-LANE-7663e9?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/LaneMusicApp/Lane-Native"><img alt="Native development" src="https://img.shields.io/badge/NATIVE-DEVELOPMENT-20222b?style=for-the-badge&logo=rust&logoColor=white"></a>
   <a href="https://github.com/LaneMusicApp/lanes-app/issues"><img alt="Feedback" src="https://img.shields.io/badge/FEEDBACK-ISSUES-20222b?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
@@ -21,12 +20,11 @@
 
 Личная библиотека, собственные плейлисты, любимые треки и офлайн-прослушивание — в одном приложении.
 
-### Наши проекты / Our projects
+### Наше приложение / Our app
 
 | Проект | Описание | Статус |
 | :--- | :--- | :--- |
 | [**Lane**](https://github.com/LaneMusicApp/lanes-app) | Стабильный кроссплатформенный клиент — React / TypeScript / Electron | [Скачать](https://github.com/LaneMusicApp/lanes-app/releases/latest) |
-| [**Lane Native**](lane-app.site) | Новый нативный клиент на Rust и Slint с фокусом на быстродействие и экономию ресурсов | В разработке |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-171923?style=flat-square&logo=windows&logoColor=white" alt="Windows">
