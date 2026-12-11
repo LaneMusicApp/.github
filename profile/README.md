@@ -26,7 +26,7 @@
 | Проект | Описание | Статус |
 | :--- | :--- | :--- |
 | [**Lane**](https://github.com/LaneMusicApp/lanes-app) | Стабильный кроссплатформенный клиент — React / TypeScript / Electron | [Скачать](https://github.com/LaneMusicApp/lanes-app/releases/latest) |
-| [**Lane Native**](https://github.com/LaneMusicApp/Lane-Native) | Новый нативный клиент на Rust и Slint с фокусом на быстродействие и экономию ресурсов | В разработке |
+| [**Lane Native**](lane-app.site) | Новый нативный клиент на Rust и Slint с фокусом на быстродействие и экономию ресурсов | В разработке |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-171923?style=flat-square&logo=windows&logoColor=white" alt="Windows">
