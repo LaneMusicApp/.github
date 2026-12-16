@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LaneMusicApp/.github/main/profile/assets/banner.svg" width="100%" alt="Lane — Your music. Your vibe. Your Lane.">
+  <img src="https://raw.githubusercontent.com/LaneMusicApp/.github/main/profile/assets/banner.svg" width="100%" alt="Oryva — музыка для каждого">
 </p>
 
 <p align="center">
@@ -7,26 +7,31 @@
   <sub>An independent cross-platform music player, built for the way you listen.</sub>
 </p>
 
+> **Lane становится Oryva.** Мы готовим новую идентичность и нативный клиент на Rust. Проект не связан с музыкальным сервисом Lane (sklane.com). Существующие аккаунты, библиотеки и релизы остаются доступными. Старые адреса GitHub и названия установщиков сохраняются на время перехода.
+>
+> **Lane is becoming Oryva.** This project is independent and is not affiliated with Lane (sklane.com). Existing release links and account data remain available during the transition.
+
 <p align="center">
-  <a href="https://github.com/LaneMusicApp/lanes-app/releases/latest"><img alt="Download Lane" src="https://img.shields.io/badge/DOWNLOAD-LANE-7663e9?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/LaneMusicApp/lanes-app/issues"><img alt="Feedback" src="https://img.shields.io/badge/FEEDBACK-ISSUES-20222b?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/LaneMusicApp/lanes-app/releases/latest"><img alt="Download current release" src="https://img.shields.io/badge/DOWNLOAD-CURRENT_RELEASE-222222?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/LaneMusicApp/lanes-app/issues"><img alt="Feedback" src="https://img.shields.io/badge/FEEDBACK-ISSUES-222222?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
 
 ### Музыка без лишнего / Music, your way
 
-**My Vibe** — персональная волна и ежедневные миксы
-**Lane Flow** — синхронизированные тексты песен 
-**Lane Connect** — управление воспроизведением с другого устройства
+- **My Vibe** — персональная волна и ежедневные миксы
+- **Oryva Flow** — синхронизированные тексты песен
+- **Oryva Connect** — управление воспроизведением с другого устройства
 
 Личная библиотека, собственные плейлисты, любимые треки и офлайн-прослушивание — в одном приложении.
 
-### Наше приложение / Our app
+### Наши приложения / Our apps
 
 | Проект | Описание | Статус |
 | :--- | :--- | :--- |
-| [**Lane**](https://github.com/LaneMusicApp/lanes-app) | Стабильный кроссплатформенный клиент — React / TypeScript / Electron | [Скачать](https://github.com/LaneMusicApp/lanes-app/releases/latest) |
+| [**Oryva (stable)**](https://github.com/LaneMusicApp/lanes-app) | Кроссплатформенный клиент — React / TypeScript / Electron | [Скачать текущую версию](https://github.com/LaneMusicApp/lanes-app/releases/latest) |
+| [**Oryva Native**](https://github.com/LaneMusicApp/Lane-Native) | Новый клиент — Rust / Slint | В разработке |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-171923?style=flat-square&logo=windows&logoColor=white" alt="Windows">
@@ -39,6 +44,5 @@
 ---
 
 <p align="center">
-  <sub>Built with care for music and the people who listen to it.</sub><br>
-  <strong>Lane Music</strong>
+  <strong>Oryva — от людей для людей.</strong>
 </p>
