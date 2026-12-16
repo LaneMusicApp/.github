@@ -7,9 +7,9 @@
   <sub>An independent cross-platform music player, built for the way you listen.</sub>
 </p>
 
-> **Lane становится Oryva.** Мы готовим новую идентичность и нативный клиент на Rust. Проект не связан с музыкальным сервисом Lane (sklane.com). Существующие аккаунты, библиотеки и релизы остаются доступными. GitHub перенаправляет старые ссылки на репозитории. Названия установщиков версии 1.x сохраняются на время перехода.
+> **Oryva — новое название нашего проекта.** Мы готовим нативный клиент на Rust. Проект не связан с музыкальным сервисом Lane (sklane.com). Существующие аккаунты, библиотеки и релизы остаются доступными. GitHub перенаправляет старые ссылки на репозитории. Названия установщиков версии 1.x сохраняются на время перехода.
 >
-> **Lane is becoming Oryva.** This project is independent and is not affiliated with Lane (sklane.com). Existing release links and account data remain available during the transition.
+> **Oryva is our new name.** This project is independent and is not affiliated with Lane (sklane.com). Existing release links and account data remain available during the transition.
 
 <p align="center">
   <a href="https://github.com/OryvaMusicApp/oryva-app/releases/latest"><img alt="Download current release" src="https://img.shields.io/badge/DOWNLOAD-CURRENT_RELEASE-222222?style=for-the-badge&logo=github&logoColor=white"></a>
