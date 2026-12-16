@@ -7,7 +7,7 @@
   <sub>An independent cross-platform music player, built for the way you listen.</sub>
 </p>
 
-> **Oryva — новое название нашего проекта.** Мы готовим нативный клиент на Rust. Проект не связан с музыкальным сервисом Lane (sklane.com). Существующие аккаунты, библиотеки и релизы остаются доступными. GitHub перенаправляет старые ссылки на репозитории. Названия установщиков версии 1.x сохраняются на время перехода.
+> **Oryva — новое название нашего проекта.** Мы готовим нативный клиент на Rust. Проект не связан с музыкальным сервисом Lane (sklane.com). Существующие аккаунты, библиотеки и релизы остаются доступными. GitHub перенаправляет старые ссылки на репозитории. Начиная с 1.8.21 установщики получают имя Oryva; у старых релизов сохраняются оригинальные имена файлов.
 >
 > **Oryva is our new name.** This project is independent and is not affiliated with Lane (sklane.com). Existing release links and account data remain available during the transition.
 
